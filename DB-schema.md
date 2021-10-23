@@ -1,0 +1,1 @@
+<img width="650" alt="db_schema" src="https://user-images.githubusercontent.com/29108753/138558447-de8496f7-0006-4d15-9dea-929b5da30758.png">
