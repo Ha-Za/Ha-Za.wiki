@@ -1,1 +1,3 @@
-[<img width="750" alt="Flowchart" src="https://user-images.githubusercontent.com/29108753/138558448-4d757fe7-3e1a-4c5e-8a5a-05e0a143addf.png">](https://user-images.githubusercontent.com/29108753/138558448-4d757fe7-3e1a-4c5e-8a5a-05e0a143addf.png)
+[Flowchart Link](https://www.figma.com/file/EYMZZ2RaxaPcwkPdCe6FOw/Ha-Za-Flowchart)
+
+[<img width="750" alt="Flowchart" src="https://user-images.githubusercontent.com/29108753/138636510-2e301d77-6adb-4156-a019-f2ef6b1473e9.png">](https://user-images.githubusercontent.com/29108753/138636510-2e301d77-6adb-4156-a019-f2ef6b1473e9.png)
