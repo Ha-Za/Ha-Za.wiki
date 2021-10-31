@@ -1,1 +1,1 @@
-<img width="650" alt="db_schema" src="https://user-images.githubusercontent.com/29108753/138558447-de8496f7-0006-4d15-9dea-929b5da30758.png">
+![image](https://user-images.githubusercontent.com/39267361/139580807-81fddefa-7640-4509-8449-75df941b37fc.png)
