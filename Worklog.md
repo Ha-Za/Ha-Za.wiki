@@ -1,7 +1,10 @@
 ### 김무현
 - [<img src="https://img.shields.io/badge/Github-moo9205-181717?style=for-the-badge&logo=GitHub/">](https://github.com/moo9205)
 - Position: Front-End
-- Stack:
+- Stack: <img src="https://img.shields.io/badge/TypeScript-007ACC?style=flat-square&logo=TypeScript&logoColor=white"/></a> <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=React&logoColor=black"/></a> <img src="https://img.shields.io/badge/React_Hooks-9cf?style=flat-square&logo=React&logoColor=black"/></a>
+<img src="https://img.shields.io/badge/React Router-CA4245?style=flat-square&logo=React Router&logoColor=white"/></a> <img src="https://img.shields.io/badge/Redux-%23593d88.svg?style=flat-square&logo=redux&logoColor=white"/></a>
+<img src="https://img.shields.io/badge/styled--components-DB7093?style=flat-square&logo=styled-components&logoColor=white"/></a>
+
 <details>
 <summary>Contribution</summary>
 <br />
@@ -11,7 +14,9 @@
 ### 김용우
 - [<img src="https://img.shields.io/badge/Github-magababo-181717?style=for-the-badge&logo=GitHub/">](https://github.com/magababo)
 - Position: Back-End
-- Stack:
+- Stack: <img src="https://img.shields.io/badge/TypeScript-007ACC?style=flat-square&logo=TypeScript&logoColor=white"/></a> <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=Node.js&logoColor=white"/>
+<img src="https://img.shields.io/badge/Express-000000?style=flat-square&logo=Express&logoColor=white"/></a>
+<img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=MySQL&logoColor=white"/></a> <img src="https://img.shields.io/badge/Sequelize-258FFA?style=flat-square&logo=sequelize"/></a> <img src="https://img.shields.io/badge/JWT-000000?style=flat-square&logo=JSONWEBTokens&logoColor=white"/></a> <img src="https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=Amazon AWS&logoColor=white"/></a>
 <details>
 <summary>Contribution</summary>
 <br />
@@ -21,7 +26,9 @@
 ### 김태호
 - [<img src="https://img.shields.io/badge/Github-TAETAEHO-181717?style=for-the-badge&logo=GitHub/">](https://github.com/TAETAEHO)
 - Position: Back-End
-- Stack:
+- Stack: <img src="https://img.shields.io/badge/TypeScript-007ACC?style=flat-square&logo=TypeScript&logoColor=white"/></a> <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=Node.js&logoColor=white"/>
+<img src="https://img.shields.io/badge/Express-000000?style=flat-square&logo=Express&logoColor=white"/></a>
+<img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=MySQL&logoColor=white"/></a> <img src="https://img.shields.io/badge/Sequelize-258FFA?style=flat-square&logo=sequelize"/></a>
 <details>
 <summary>Contribution</summary>
 <br />
@@ -30,8 +37,24 @@
 ### 하경주
 - [<img src="https://img.shields.io/badge/Github-TTurbo0824-181717?style=for-the-badge&logo=GitHub/">](https://github.com/TTurbo0824)
 - Position: Front-End
-- Stack: 
+- Stack: <img src="https://img.shields.io/badge/TypeScript-007ACC?style=flat-square&logo=TypeScript&logoColor=white"/></a> <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=React&logoColor=black"/></a> <img src="https://img.shields.io/badge/React_Hooks-9cf?style=flat-square&logo=React&logoColor=black"/></a>
+<img src="https://img.shields.io/badge/React Router-CA4245?style=flat-square&logo=React Router&logoColor=white"/></a> <img src="https://img.shields.io/badge/Redux-%23593d88.svg?style=flat-square&logo=redux&logoColor=white"/></a>
+<img src="https://img.shields.io/badge/styled--components-DB7093?style=flat-square&logo=styled-components&logoColor=white"/></a>
+
 <details>
 <summary>Contribution</summary>
 <br/>
+
+**1. 프론트엔드**
+
+- 로그인 모달
+   * JWT 로그인
+- 회원가입 모달
+   * 유효성 검사 기능
+- 회원 마이페이지
+   * 회원 정보 수정 기능
+   * 회원 탈퇴 수정 기능
+- 헤더/푸터
+- Notification 모달
+
 </details>
