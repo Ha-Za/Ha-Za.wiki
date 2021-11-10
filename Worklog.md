@@ -8,6 +8,15 @@
 <details>
 <summary>Contribution</summary>
 <br />
+
+- **메인페이지**
+  - Todo 아이템 추가
+  - Todo 수정
+  - Todo 삭제
+  - Login / Guest Mode(access token 유무)에 따라 Todo list 저장방식 다르게 구현
+    - Login Mode => 서버로 post요청 후 DB에 저장
+    - GuesT Mode => sessionStorage에 저장
+
 </details>
 
 
