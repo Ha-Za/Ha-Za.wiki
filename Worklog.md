@@ -42,7 +42,7 @@
 <summary>Contribution</summary>
 <br />
 
-**2. 백엔드**
+**1. 백엔드**
 
 - Todo 컨트롤러
   * getTodoList, createTodoList, EditTodoList, DeleteTodoList 컨트롤러 개발
