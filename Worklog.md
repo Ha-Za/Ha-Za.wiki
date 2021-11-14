@@ -45,10 +45,12 @@
 
 ### 하경주
 - [<img src="https://img.shields.io/badge/Github-TTurbo0824-181717?style=for-the-badge&logo=GitHub/">](https://github.com/TTurbo0824)
-- Position: Front-End
+- Position: Full Stack
 - Stack: <img src="https://img.shields.io/badge/TypeScript-007ACC?style=flat-square&logo=TypeScript&logoColor=white"/></a> <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=React&logoColor=black"/></a> <img src="https://img.shields.io/badge/React_Hooks-9cf?style=flat-square&logo=React&logoColor=black"/></a>
 <img src="https://img.shields.io/badge/React Router-CA4245?style=flat-square&logo=React Router&logoColor=white"/></a> <img src="https://img.shields.io/badge/Redux-%23593d88.svg?style=flat-square&logo=redux&logoColor=white"/></a>
-<img src="https://img.shields.io/badge/styled--components-DB7093?style=flat-square&logo=styled-components&logoColor=white"/></a>
+<img src="https://img.shields.io/badge/styled--components-DB7093?style=flat-square&logo=styled-components&logoColor=white"/></a> <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=Node.js&logoColor=white"/>
+<img src="https://img.shields.io/badge/Express-000000?style=flat-square&logo=Express&logoColor=white"/></a>
+<img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=MySQL&logoColor=white"/></a> <img src="https://img.shields.io/badge/Sequelize-258FFA?style=flat-square&logo=sequelize"/></a>
 
 <details>
 <summary>Contribution</summary>
