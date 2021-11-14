@@ -63,12 +63,18 @@
 - 회원 마이페이지
    * 회원 정보 수정 기능
    * 회원 탈퇴 수정 기능
-- Todo 리스트
+- 메인 페이지
   * Todo 아이템 추가
-  * Todo 수정
-  * Todo 삭제
+  * Todo 아이템 편집
+  * Todo 아이템 삭제
   * Drag and Drop 기능 구현
 - 헤더/푸터
 - Notification 모달
+
+**2. 백엔드**
+
+- Todo 컨트롤러
+  * Todo 아이템 편집 기능 구현
+  * Drag and Drop 시, Todo 아이템 타입 변경 기능 구현
 
 </details>
