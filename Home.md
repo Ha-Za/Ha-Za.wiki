@@ -1,4 +1,4 @@
-<img width="150" alt="logo" src="https://user-images.githubusercontent.com/29108753/140607654-a391f088-7fa2-4ceb-a09d-1d312d7a6e0e.png">
+<img width="150" alt="logo" src="https://user-images.githubusercontent.com/29108753/141671217-06852d31-e516-4dc5-a46d-0770ce14ec31.png">
 
 ### **Ha-Za와 함께 하자!**
 
@@ -7,6 +7,6 @@
 <br/>
 <br/>
 
-### **[Ha-Za 배포링크]()**
+### **[Ha-Za 배포링크](https://ha-za.live/)**
 ### **[Ha-Za Client](https://github.com/Ha-Za/Ha-Za/tree/master/client)**
 ### **[Ha-Za Server](https://github.com/Ha-Za/Ha-Za/tree/master/server)**
