@@ -4,9 +4,6 @@
 ## Login
 <img width="650px" alt="login" src="https://user-images.githubusercontent.com/29108753/141670916-448a0c55-f973-4746-bcfa-b63a59da4491.gif">
 
-## Log Out
-<img width="650px" alt="logout" src="https://user-images.githubusercontent.com/29108753/141671142-734a026f-76c9-4e81-95e4-8806efaea8bb.gif">
-
 ## Add Todo
 <img width="650px" alt="add_todo" src="https://user-images.githubusercontent.com/29108753/141670918-753d9879-cf0a-469b-ba61-ea6befd55371.gif">
 
