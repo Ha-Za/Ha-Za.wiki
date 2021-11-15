@@ -29,6 +29,17 @@
 <details>
 <summary>Contribution</summary>
 <br />
+
+- Basic Server side config setting
+- Database ORM: sequlize setting
+- AWS setting
+- user 컨트롤러
+  * login, logout, signup 컨트롤러 개발
+- mypage 컨트롤러
+  * user-info edit, get, withdrawal 컨트롤러 개발
+
+</details>
+
 </details>
 
 
